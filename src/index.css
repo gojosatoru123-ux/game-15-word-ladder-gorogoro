@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: hsl(226 100% 94%);
+  --color-foreground: hsl(0 0% 29%);
+  
+  --color-primary: hsl(0 100% 71%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  
+  --color-secondary: hsl(176 56% 55%);
+  --color-secondary-foreground: hsl(0 0% 100%);
+  
+  --color-accent: hsl(50 100% 71%);
+  --color-accent-foreground: hsl(0 0% 18%);
+  
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(0 0% 18%);
+  
+  --color-popover: hsl(0 0% 100%);
+  --color-popover-foreground: hsl(0 0% 18%);
+  
+  --color-muted: hsl(226 100% 97%);
+  --color-muted-foreground: hsl(0 0% 60%);
+  
+  --color-destructive: hsl(0 84.2% 60.2%);
+  --color-destructive-foreground: hsl(0 0% 98%);
+  
+  --color-border: hsl(0 0% 93%);
+  --color-input: hsl(0 0% 93%);
+  --color-ring: hsl(0 100% 71%);
+  
+  --radius-lg: 1rem;
+  --radius-md: 0.75rem;
+  --radius-sm: 0.5rem;
+  
+  --shadow-vibrant: 0 8px 0 rgba(0,0,0,0.05);
+  --shadow-tile: 0 4px 0 rgba(0,0,0,0.1);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer components {
+  .vibrant-card {
+    @apply bg-white rounded-[32px] border-3 border-[#F0F0F0] shadow-[0_8px_0_rgba(0,0,0,0.05)];
+  }
+  
+  .vibrant-tile {
+    @apply w-[45px] h-[45px] sm:w-[65px] sm:h-[65px] bg-white border-2 sm:border-3 border-[#EAEAEA] rounded-lg sm:rounded-xl flex items-center justify-center text-xl sm:text-3xl font-extrabold text-[#2F2E41] shadow-[0_3px_0_rgba(0,0,0,0.1)] sm:shadow-[0_4px_0_rgba(0,0,0,0.1)] transition-all duration-200;
+  }
+  
+  .vibrant-btn {
+    @apply h-[50px] sm:h-[60px] px-4 sm:px-8 rounded-full font-extrabold text-sm sm:text-base shadow-[0_4px_0_rgba(0,0,0,0.1)] transition-transform active:scale-95 flex items-center gap-2;
+  }
+}
